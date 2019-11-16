@@ -1,2 +1,2 @@
-Quando si avvia il ServerUDPEcho il server va online nella propria rete e si mette in attesa di un messaggio da un client o una serie di client; il server funziona tele che si mette in ascolto e appena riceve un messaggio lo mette in output e si rimette in ascolto,
-In contemporanea al server viene lanciato anche un programma che permette la ricezione e l'invio dei messaggi che sfrutta dei datagramPacket e dei datagramSocket.
+Quando si avvia il ServerUDPEcho il server va online nella propria rete e si mette in attesa di un messaggio da un client o una serie di client; il server si mette in ascolto e appena riceve un messaggio lo da in output a tutti gli altri client connessi e si rimette in ascolto,
+In contemporanea al server viene lanciato anche un programma (UDPEcho) che permette la ricezione e l'invio dei messaggi che sfrutta dei datagramPacket e dei datagramSocket.
