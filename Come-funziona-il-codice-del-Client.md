@@ -1,5 +1,5 @@
 Quando si avvia la ChatUDPclient si connette alla porta di un server tramite un indirizzo IP; dopo che avvenuta la connessione il client si mette in ascolto per ricevere i messaggi inviati da altri client al server;
 il collegamento al server avviene tramite un indirizzo ip, ed il numero della porta corrispondente. 
 Insieme al Client vengono lanciati anche altri due codici che servono per poter ricevere ed inviare i vari messaggi (ReceveFromServerAndPrint, SendUserInputToServer).
-Per ricevere i messaggi si sfrutta un DatagramPacket che da la possibilità di inviare i messaggi perché al suo interno ha un buffer di byte;
-mentre il datagramSocket lo si usa per ricevere i messaggi dai vari server/client.
+All'interno del client si crea un DatagramSocket che serve per creare un collegamento tra Client e server, e lo si usa per far viaggiare i pacchetti(DatagramPacket).
+I DatagramPacket si usano per inviare e ricevere i pacchetti di dati, al loro interno si inseriscono l'indirizzo IP e la porta del Client insieme ai dati; in questa maniera non abbiamo bisogno di dare una porta al Socket del Client, ed il server può salvarsi il percorso verso il Client.
